@@ -1,0 +1,15 @@
+LOGO SETUP INSTRUCTIONS
+=======================
+
+To add your Aarna Secure Services logo to the website:
+
+1. Save your logo image as: logo.png
+2. Place it in this folder: d:\AARNA\public\
+3. The logo should be a PNG with transparent background (recommended)
+4. Optimal size: 150-200px height for best quality
+5. The logo will automatically appear in the header next to the company name
+
+Current logo file expected: d:\AARNA\public\logo.png
+
+The website will automatically use this logo once you place it in the public folder.
+No code changes needed - just replace the file!

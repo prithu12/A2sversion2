@@ -1,0 +1,21 @@
+.home-page {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--light-bg);
+  transition: background-color 0.3s ease;
+}
+
+body.dark-theme .home-page {
+  background-color: var(--light-bg);
+}
+
+/* Global Section Spacing */
+.home-page > section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Add a subtle pattern overlay for dark mode - Neutralized */
+body.dark-theme .home-page::before {
+  display: none;
+}
